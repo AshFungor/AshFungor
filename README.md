@@ -7,11 +7,13 @@
 
 C++ dev
 
-Hey, I've graduated from Higher School of Economics (HSE) in 2026 with bachelor in Information Security. During the studing, I've worked part-time and taken part in CAVISE project.
+Hey, I graduated from the Higher School of Economics (HSE) in 2026 with a bachelor's degree in Information Security. During my studies, I worked part-time and took part in the CAVISE project.
+
 My work experience includes the following:
-1) I've interned in Embedded Systems at Yandex, developing smart home device software, powering AI home assistant
-2) I've worked for 1,5 year at Astra Core OS team, working on system logging primarly
-3) I'm emplyed at Yandex, working as backend developer, helping to launch new projects within the company
+
+1) I interned in Embedded Systems at Yandex, developing smart home device software for an AI home assistant.
+2) I worked on the Astra Core OS team for 1.5 years, primarily focusing on system logging.
+3) I'm employed at Yandex as a backend developer, helping to launch new projects within the company.
 
 ## Toolbox
 
