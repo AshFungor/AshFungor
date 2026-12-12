@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="300" viewBox="0 0 600 300" fill="none" role="img" aria-labelledby="title desc">
+  <title id="title">AshFungor — C++ dev</title>
+  <desc id="desc">A compact navy blueprint with a blue signal tracing a circuit.</desc>
+  <defs><pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" stroke="#1F354E" stroke-width="1"/></pattern></defs>
+  <style>.signal { stroke-dasharray:20 860; animation:flow 16s linear infinite; } @keyframes flow { to { stroke-dashoffset:-880; } } @media (prefers-reduced-motion:reduce) { .signal { animation:none; } }</style>
+  <rect x="1" y="1" width="598" height="298" rx="8" fill="#0B1220" stroke="#28415D"/>
+  <rect x="1" y="1" width="598" height="298" rx="8" fill="url(#grid)"/>
+  <path d="M24 254H378L414 218H550V56H468L440 28H350" stroke="#355D83" stroke-width="1.5"/>
+  <path class="signal" d="M24 254H378L414 218H550V56H468L440 28H350" stroke="#8CC6FF" stroke-width="2"/>
+  <circle cx="24" cy="254" r="4" fill="#79B8FF"/>
+  <g font-family="ui-monospace, 'DejaVu Sans Mono', Consolas, monospace">
+    <text x="31" y="151" fill="#E5EFFB" font-size="81" font-weight="600" letter-spacing="-4">AshFungor<tspan fill="#79B8FF">.</tspan></text>
+    <text x="36" y="199" fill="#B8CBE0" font-size="26">C++ dev</text>
+  </g>
+  <path d="M12 32V12H32M568 12H588V32M12 268V288H32M568 288H588V268" stroke="#547CA5"/>
+</svg>

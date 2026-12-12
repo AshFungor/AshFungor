@@ -1,23 +1,49 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=001F3F&height=120&section=header" alt="header"/>
+<picture>
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="./assets/header-mobile-static.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/header-static.svg">
+  <source media="(max-width: 600px)" srcset="./assets/header-mobile.svg">
+  <img src="./assets/header.svg" width="100%" alt="AshFungor — C++ dev. A navy blueprint with animated circuit traces connected to an empty processor.">
+</picture>
 
-Cpp dev, interned in Embedded Systems at Yandex, working in Core OS team at Astra.
+C++ dev
 
-## What I am learning
+Hey, I've graduated from Higher School of Economics (HSE) in 2026 with bachelor in Information Security. During the studing, I've worked part-time and taken part in CAVISE project.
+My work experience includes the following:
+1) I've interned in Embedded Systems at Yandex, developing smart home device software, powering AI home assistant
+2) I've worked for 1,5 year at Astra Core OS team, working on system logging primarly
+3) I'm emplyed at Yandex, working as backend developer, helping to launch new projects within the company
 
-I study CyberSec at HSE in Russia. I'm learning design patterns, trying to have extensive view on different fields where I can create software with my stack.
+## Toolbox
 
-## What I know
+<p>
+  <img src="./assets/badges/cpp.svg" height="32" alt="C++">
+  <img src="./assets/badges/python.svg" height="32" alt="Python">
+  <img src="./assets/badges/go.svg" height="32" alt="Go">
+  <img src="./assets/badges/bash.svg" height="32" alt="Bash">
+  <img src="./assets/badges/fish.svg" height="32" alt="fish (preferred shell)">
+</p>
+<p>
+  <img src="./assets/badges/linux.svg" height="32" alt="Linux">
+  <img src="./assets/badges/cmake.svg" height="32" alt="CMake">
+  <img src="./assets/badges/bazel.svg" height="32" alt="Bazel">
+  <img src="./assets/badges/docker.svg" height="32" alt="Docker">
+  <img src="./assets/badges/meson.svg" height="32" alt="Meson">
+  <img src="./assets/badges/git.svg" height="32" alt="Git">
+  <img src="./assets/badges/github.svg" height="32" alt="GitHub">
+</p>
 
-### Tech
+## Selected projects
 
-[![Tech](https://skillicons.dev/icons?i=cpp,py,go,bash,cmake,docker,bazel)](https://skillicons.dev)
+<p>
+  <a href="https://github.com/syslog-ng/syslog-ng/pulls?q=is%3Apr+author%3AAshFungor"><img src="./assets/project-syslog-ng.svg" width="400" alt="syslog-ng — contributing to open-source log processing. View my pull requests."></a>
+  <a href="https://github.com/AshFungor/artery"><img src="./assets/project-artery.svg" width="400" alt="Artery — development on a V2X simulation framework for OMNeT++. View my development repository."></a>
+</p>
 
-### Dev Workflow
+## Currently exploring
 
-[![Dev Workflow](https://skillicons.dev/icons?i=linux,vscode,git,github)](https://skillicons.dev)
+- Building a broader vocabulary for structuring software.
+- More places to apply my stack.
 
-## Github
+[Browse repositories →](https://github.com/AshFungor?tab=repositories)
 
-<img alt="stats" src="https://github-readme-stats.vercel.app/api?username=AshFungor&theme=github_dark&show_icons=true&show=reviews,prs_merged,prs_merged_percentage&hide=commits,issues"/>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=001F3F&height=120&section=footer" alt="footer"/>
+<img src="./assets/footer.svg" width="100%" alt="">
